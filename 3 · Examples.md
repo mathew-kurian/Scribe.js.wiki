@@ -38,6 +38,6 @@ app.use('/logs', scribe.webPanel());
 ```
 
 #More Examples
-Visit [/examples`](https://github.com/bluejamesbond/Scribe.js/tree/master/examples) to see more detailed examples. You will also be able to run each of these examples on your computer easily. This can be done by accessing the folder on Terminal or Command Prompt and just typing: `node <example-name>.js`.
+Visit [/examples](https://github.com/bluejamesbond/Scribe.js/tree/master/examples) to see more detailed examples. You will also be able to run each of these examples on your computer easily. This can be done by accessing the folder on Terminal or Command Prompt and just typing: `node <example-name>.js`.
 
 
