@@ -29,10 +29,7 @@
   * [LogWriter.save(log, opt)](#logwritersavelog-opt)
   * [LogWriter.saveOpt(logger)](#logwritersaveoptlogger)
   * [LogWriter.addLogger(logger)](#logwriteraddloggerlogger)
-  * [*How logs are saved ?*](#how-logs-are-saved)
-  * [Example](#example)
 * [WebPanel](#webpanel)
-  * [Dev tips :](#dev-tips)
 * [ExpressLogger](#expresslogger)
   * [ExpressLogger.logger(console, filter)](#expressloggerloggerconsole-filter)
 
@@ -116,7 +113,7 @@ These loggers are :
 - `warning()`
 - `dir()`
 
-See [`/examples/basic.js`](/examples/basic.js)
+See [`/examples/basic.js`](https://raw.githubusercontent.com/bluejamesbond/Scribe.js/master/examples/basic.js)
 
 ###scribe.webPanel()
 
@@ -143,7 +140,7 @@ app.use('/logs', scribe.webPanel());
 app.use(scribe.express.logger());
 ```
 
-See also : [`/examples/expressLogger_custom.js`](/examples/expressLogger_custom.js)
+See also : [`/examples/expressLogger_custom.js`](https://raw.githubusercontent.com/bluejamesbond/Scribe.js/master/examples/expressLogger_custom.js)
 
 
 ###scribe.LogWriter
@@ -153,7 +150,7 @@ See also : [`/examples/expressLogger_custom.js`](/examples/expressLogger_custom.
 Use the constructor to built your own instance of LogWriter. Usefull when you need, by example, to change to full path of a log file.
 Default is : `[YYYY]/[MM]/[DD_MM_YY].[logger].json`.
 
-You can by example change it to `[user]/[logger]/[DD_MMM_YY].[logger].json`. See [`/examples/logWriter_config.js`](/examples/logWriter_config.js).
+You can by example change it to `[user]/[logger]/[DD_MMM_YY].[logger].json`. See [`/examples/logWriter_config.js`](https://raw.githubusercontent.com/bluejamesbond/Scribe.js/master/examples/logWriter_config.js).
 
 
 ###scribe.Console2
@@ -238,8 +235,8 @@ var myConfigConsole = scribe.console({
 
 See :
 
-- [`/examples/run_with_config.js`](/examples/run_with_config.js)
-- [`/examples/console2.js`](/examples/console2.js)
+- [`/examples/run_with_config.js`](https://raw.githubusercontent.com/bluejamesbond/Scribe.js/master/examples/run_with_config.js)
+- [`/examples/console2.js`](https://raw.githubusercontent.com/bluejamesbond/Scribe.js/master/examples/console2.js)
 
 ###Console2.time()
 Tell the logger to log the time (ISO format).
@@ -267,8 +264,6 @@ console.tag("A tag", {msg : "A another tag", colors : ['red', 'inverse']}).log('
 
 ###Console2.file(), Console2.f()
 Tell the logger to log the filename and the line of the log.
-
-
 
 ###Console2.addLogger(name, colors, opt)
 
@@ -315,7 +310,7 @@ Do not use this unless you want to change how args you pass to a logger are prin
 - If all args ar string of number, will use `util.format.apply()` as the original nodejs console does.
 - If object or array are present, will print the args line by line and object/arg on multilines.
 
-See [`/examples/console2.js`](/examples/console2.js)
+See [`/examples/console2.js`](https://raw.githubusercontent.com/bluejamesbond/Scribe.js/master/examples/console2.js)
 
 
 ###Console2.buildContext(log, opt)
@@ -359,7 +354,7 @@ console.tag('Multiple args and big context').time().file().demo(
 console.log("Demo").time().warning("Test").info("some info");
 ```
 
-See [`/examples/console2.js`](/examples/console2.js)
+See [`/examples/console2.js`](https://raw.githubusercontent.com/bluejamesbond/Scribe.js/master/examples/console2.js)
 
 
 ###Console2 events
@@ -475,3 +470,32 @@ Save logger opt in root folder
 
 ###LogWriter.addLogger(logger)
 Call saveOpt().
+
+# WebPanel
+
+An express router that served an HTML logs explorer.
+
+**Example** :
+
+```javascript
+var scribe = require('scribe')(),
+    app    = express();
+
+app.use('\logs', scribe.webPanel());
+
+app.listen(8080);
+```
+
+See :
+
+- [`/examples/webPanel.js`](https://raw.githubusercontent.com/bluejamesbond/Scribe.js/master/examples/webPanel.js)
+- [`/examples/webPanel_auth.js`](https://raw.githubusercontent.com/bluejamesbond/Scribe.js/master/examples/webPanel_auth.js) where the webPanel is protected by a basic HTTP authentification.
+
+
+## ExpressLogger
+
+![express logger demo](https://raw.githubusercontent.com/bluejamesbond/Scribe.js/master/__misc/expressLoggerDemo.png)
+
+###ExpressLogger.logger(console, filter)
+An utility to log each request made to an express server.
+See [`scribe.express.logger()`](#scribeexpressloggerconsole-validate)
