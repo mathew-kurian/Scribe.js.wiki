@@ -1,5 +1,15 @@
 ##Console2(opt)
 
+* [Console2(opt)](#console2opt)
+  * [Console2.time()](#console2time)
+  * [Console2.date()](#console2date)
+  * [Console2.tag(\*args), Console2.t(\*args)](#console2tagargs-console2targs)
+  * [Console2.file(), Console2.f()](#console2file-console2f)
+  * [Console2.addLogger(name, colors, opt)](#console2addloggername-colors-opt)
+  * [Console2.buildArgs(log)](#console2buildargslog)
+  * [Console2.buildContext(log, opt)](#console2buildcontextlog-opt)
+  * [Console2.\[your logger\](*args)](#console2your-loggerargs)
+  * [Console2 events](#console2-events)
 ![console2 demo](https://github.com/bluejamesbond/Scribe.js/blob/master/__misc/console2Demo.png)
 
 ```javascript
