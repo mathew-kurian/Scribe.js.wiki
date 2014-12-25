@@ -1,6 +1,20 @@
-## LogWriter(rootPath)
-
 ![logWriter demo](https://github.com/bluejamesbond/Scribe.js/blob/master/__misc/logWriterDemo.png)
+
+* [LogWriter(rootPath)](#logwriterrootpath)
+  * [LogWriter.initHistory()](#logwriterinithistory)
+  * [LogWriter.createDir(path, callback)](#logwritercreatedirpath-callback)
+  * [LogWriter.appendFile(pathToFile, content, callback)](#logwriterappendfilepathtofile-content-callback)
+  * [LogWriter.writeFile(pathToFile, content, callback)](#logwriterwritefilepathtofile-content-callback)
+  * [LogWriter.newFileHistory(pathToFile)](#logwriternewfilehistorypathtofile)
+  * [logWriter.getUser()](#logwritergetuser)
+  * [LogWriter.getPath(opt)](#logwritergetpathopt)
+  * [LogWriter.getFile(opt)](#logwritergetfileopt)
+  * [LogWriter.path(opt)](#logwriterpathopt)
+  * [LogWriter.save(log, opt)](#logwritersavelog-opt)
+  * [LogWriter.saveOpt(logger)](#logwritersaveoptlogger)
+  * [LogWriter.addLogger(logger)](#logwriteraddloggerlogger)
+
+## LogWriter(rootPath)
 
 LogWriter constructor. Highly configurable as all functions are public. See code.
 
