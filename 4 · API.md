@@ -1,5 +1,3 @@
-# Documentation
-
 * [scribe(config)](#scribeconfig)
   * [scribe.console(config, logWriter)](#scribeconsoleconfig-logwriter)
   * [scribe.webPanel()](#scribewebpanel)
@@ -32,6 +30,7 @@
 * [WebPanel](#webpanel)
 * [ExpressLogger](#expresslogger)
   * [ExpressLogger.logger(console, filter)](#expressloggerloggerconsole-filter)
+______
 
 ScribeJS is divided is 4 main modules :
 
@@ -55,7 +54,7 @@ Or :
 var scribe = require('scribe')();
 ```
 Use this import if you want to configure or custom something.
-
+______
 
 ##scribe(config)
 
