@@ -2,6 +2,13 @@
 var scribe = require('scribe')();
 ```
 
+* [scribe(config)](#scribeconfig)
+  * [scribe.console(config, logWriter)](#scribeconsoleconfig-logwriter)
+  * [scribe.webPanel()](#scribewebpanel)
+  * [scribe.express.logger(console, validate)](#scribeexpressloggerconsole-validate)
+  * [scribe.LogWriter](#scribelogwriter)
+  * [scribe.Console2](#scribeconsole2)
+
 ##scribe(config)
 
 **Params** :
