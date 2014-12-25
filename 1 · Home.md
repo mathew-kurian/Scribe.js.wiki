@@ -1,4 +1,4 @@
-![Logo](__misc/scribejs design logo [a].png)
+![Logo](https://raw.githubusercontent.com/bluejamesbond/Scribe.js/master/__misc/scribejs%20design%20logo%20%5Ba%5D.png)
 
 #Introducing Scribe.js
 
