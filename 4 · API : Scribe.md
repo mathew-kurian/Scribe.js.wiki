@@ -15,7 +15,7 @@ var scribe = require('scribe')();
 
 - `config` : *Optional.*
     - `rootPath` : logs folder for LogWriter. Default `/logs`
-    - `createDefaultConsole` : Boolean. If `true` : create a Console2 instance attached to `process.console`. Default `true`. See [Using Scribe through your modules](#using-scribe-through-your-modules)
+    - `createDefaultConsole` : Boolean. If `true` : create a Console2 instance attached to `process.console`. Default `true`. See [[Using Scribe through your modules|5 · Tips n' Tricks#using-scribe-through-your-modules]]
 
 
 **Return** : an object with this properties
@@ -34,10 +34,10 @@ Create a new Console2 instance with LogWriter listening. This is the best way to
 **Params** :
 
 - `config`
-    - `console`  : *Optional.* [Console2 options](#console2opt)
+    - `console`  : *Optional.* [[Console2 options|4 · API : Console2]]
     - `logWiter` : *Optional.* Boolean|Object. If `false`, don't save logs on disk.
         - `rootPath` : directory where to store logs
-    - `createBasic` : *Optional*. Boolean. `true` to create [basic loggers](#basic-loggers). Default `true`.
+    - `createBasic` : *Optional*. Boolean. `true` to create [[basic loggers|4 · API : Scribe#basic-loggers]]. Default `true`.
 - `logWriter` : *Optional.* A custom LogWriter instance to use.
 
 **Return** : A Console2 instance.
