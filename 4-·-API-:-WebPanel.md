@@ -3,6 +3,8 @@
 
 An express router that served an HTML logs explorer.
 
+![webPanel demo gif](https://github.com/bluejamesbond/Scribe.js/blob/master/__misc/webPanelDemo.gif)
+
 **Example** :
 
 ```javascript
