@@ -3,7 +3,7 @@
 The following is the most rudimentary example of Scribe.
 
 ```js
-require('../scribe')(); //loads Scribe
+require('scribe-js')(); //loads Scribe
 
 var console = process.console;
 
