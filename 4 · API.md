@@ -163,7 +163,7 @@ Don't use it directly but use `scribe.console()` instead in order to hook LogWri
 
 ##Console2(opt)
 
-![console2 demo](__misc/console2Demo.png)
+![console2 demo](https://github.com/bluejamesbond/Scribe.js/blob/master/__misc/console2Demo.png)
 
 ```javascript
 require('../scribe')(); //loads Scribe (with basic loggers)
@@ -221,7 +221,7 @@ console.info('Some info').tag('A tag').log('Some logs').warning('Some warning');
 
 Colors must be [colors.js](https://github.com/Marak/colors.js) compatible.
 
-![demo colors](__misc/colorsDemo.png)
+![demo colors](https://github.com/bluejamesbond/Scribe.js/blob/master/__misc/colorsDemo.png)
 
 **Example** :
 
@@ -424,7 +424,7 @@ See [`/examples/events.js`](`/examples/events.js`)
 
 ## LogWriter(rootPath)
 
-![logWriter demo](__misc/logWriterDemo.png)
+![logWriter demo](https://github.com/bluejamesbond/Scribe.js/blob/master/__misc/logWriterDemo.png)
 
 LogWriter constructor. Highly configurable as all functions are public. See code.
 
