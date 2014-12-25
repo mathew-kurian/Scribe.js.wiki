@@ -19,6 +19,9 @@ console.warning("Hello World!");
 console.log({
     hello : "world"
 });
+
+//Now with context
+console.tag("Demo").time().file().log("Hello world");
 ```
 
 #Express
