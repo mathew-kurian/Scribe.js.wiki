@@ -10,6 +10,7 @@
   * [Console2.buildContext(log, opt)](#console2buildcontextlog-opt)
   * [Console2.\[your logger\](*args)](#console2your-loggerargs)
   * [Console2 events](#console2-events)
+
 ![console2 demo](https://github.com/bluejamesbond/Scribe.js/blob/master/__misc/console2Demo.png)
 
 ```javascript
