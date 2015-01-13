@@ -66,6 +66,7 @@ console.info('Some info').tag('A tag').log('Some logs').warning('Some warning');
 - `opt.logInConsole` : Boolean. Should all loggers print to console by default ? Default true.
 - `opt.contextMediumSize` : Int. Medium size of the context part of a log message. Used when calculating indent. Default to 45.
 - `opt.spaceSize` : Int. Space between context part and log part. Default to 4.
+- `opt.defaultTags`: Array of Strings or Objects. Default tags to print with each log.
 
 Colors must be [colors.js](https://github.com/Marak/colors.js) compatible.
 
@@ -131,7 +132,7 @@ Tell the logger to log the filename and the line of the log.
     - `alwaysTime` : Boolean. Always print time (even without time() ). Default false.
     - `alwaysDate` : Boolean. Always print date (even without date() ). Default false.
     - `logInConsole` : Boolean. Should all loggers print to console by default ? Default true.
-
+    - `defaultTags`: Array of Strings or Objects. Default tags to print with each log.
 
 **Example** :
 
