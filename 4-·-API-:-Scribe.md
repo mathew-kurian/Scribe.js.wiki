@@ -35,7 +35,7 @@ Create a new Console2 instance with LogWriter listening. This is the best way to
 
 - `config`
     - `console`  : *Optional.* [[Console2 options|4 · API : Console2]]
-    - `logWiter` : *Optional.* Boolean|Object. If `false`, don't save logs on disk.
+    - `logWriter` : *Optional.* Boolean|Object. If `false`, don't save logs on disk.
         - `rootPath` : directory where to store logs
     - `createBasic` : *Optional*. Boolean. `true` to create [[basic loggers|4 · API : Scribe#basic-loggers]]. Default `true`.
 - `logWriter` : *Optional.* A custom LogWriter instance to use.
